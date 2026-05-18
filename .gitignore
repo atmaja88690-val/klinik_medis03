@@ -1,0 +1,41 @@
+```
+# Dependency directories
+node_modules/
+vendor/
+composer.lock
+
+# Build artifacts
+dist/
+build/
+target/
+public/build/
+
+# PHP specific
+*.php~
+*.swp
+.php_cs.cache
+
+# Environment
+.env
+.env.local
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Laravel specific
+bootstrap/cache/
+storage/logs/
+storage/framework/
+```

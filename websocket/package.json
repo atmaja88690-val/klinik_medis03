@@ -1,0 +1,20 @@
+{
+  "name": "bsi-clinic-websocket",
+  "version": "1.0.0",
+  "description": "WebSocket server for BSI Clinic chat feature",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "socket.io": "^4.7.2",
+    "redis": "^4.6.10",
+    "dotenv": "^16.3.1",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

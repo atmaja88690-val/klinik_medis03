@@ -57,6 +57,9 @@ dependencies:
   
   # Optional
   local_auth: ^2.2.0               # Biometric/fingerprint lock
+  
+  # WebSocket for real-time chat
+  socket_io_client: ^2.0.3         # Socket.IO client for real-time communication
 
 dev_dependencies:
   flutter_test:
